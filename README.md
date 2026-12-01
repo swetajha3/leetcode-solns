@@ -77,6 +77,3 @@ Each solution includes, where applicable:
 Solutions are primarily implemented in **Java**.
 
 ---
-
-**LeetCode:** [swetuhh](https://leetcode.com/)  
-**GitHub:** [swetajha3](https://github.com/swetajha3)
